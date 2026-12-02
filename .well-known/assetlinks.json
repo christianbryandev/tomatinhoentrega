@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.tomatinhoentregas.twa",
+      "sha256_cert_fingerprints": [
+        "8B:4F:7E:A9:A9:1D:66:C5:4F:CA:5E:F6:2F:0F:DB:22:C1:D4:20:C0:1C:4A:75:25:81:E1:22:01:89:DD:97:9F"
+      ]
+    }
+  }
+]
